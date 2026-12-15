@@ -40,7 +40,7 @@ jobs:
           repository: Allenwdk/UniXNU
           ref: b65ccf2ce3099ca7db9a44f52061e06cbfc30e2a
           path: UniXNU
-          submodules: recursive
+          submodules: false
 
       - name: Check out uefi-uke
         uses: actions/checkout@v4
