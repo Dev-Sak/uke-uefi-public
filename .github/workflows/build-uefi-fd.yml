@@ -121,4 +121,4 @@ jobs:
           name: SILICIUM_UEFI.fd
           path: uefi-uke/Build/ukePkg/DEBUG_CLANGPDB/FV/SILICIUM_UEFI.fd
           if-no-files-found: error
-          retention-days: 14
+          retention-days: 90
