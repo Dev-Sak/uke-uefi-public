@@ -97,8 +97,10 @@ jobs:
         uses: actions/checkout@v4
         with:
           repository: Project-Silicium/Device-Binaries
-          ref: main
+          ref: f878f9911485d606060a08c098f25e8dd0de1324
           path: uefi-uke/Binaries
+      - name: Link uke binaries from nuwa
+        run: ln -sfn nuwa uefi-uke/Binaries/uke
       - name: Build the firmware
         working-directory: UniXNU
         run: |
