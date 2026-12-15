@@ -93,6 +93,12 @@ jobs:
           repository: UniXNU/DarwinBoot
           ref: 85332b317ee80898fc78939ea64e6ca52d3837a3
           path: UniXNU/drivers/DarwinBoot
+      - name: Check out the device Binaries
+        uses: actions/checkout@v4
+        with:
+          repository: Project-Silicium/Device-Binaries
+          ref: main
+          path: uefi-uke/Binaries
       - name: Build the firmware
         working-directory: UniXNU
         run: |
