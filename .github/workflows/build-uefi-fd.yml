@@ -34,6 +34,11 @@ jobs:
         with:
           path: UniXNU-uke
 
+      - uses: actions/checkout@v4
+        with:
+          repository: Allenwdk/UniXNU-uke
+          ref: main
+          path: device
       - name: Check out UniXNU (build driver)
         uses: actions/checkout@v4
         with:
@@ -88,7 +93,7 @@ jobs:
           ./unixnu build firmware --skip-preflight \
             --uefi ../uefi-uke --edk2 ../Mu_Basecore \
             --local-module refer:edk2=../Mu_Basecore \
-            -D ../UniXNU-uke -j "$(nproc)"
+            -D ../device -j "$(nproc)"
 
       - name: Check the FD size
         run: |
